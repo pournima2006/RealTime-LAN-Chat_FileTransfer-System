@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LAN Chat & File Transfer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <div class="chat-panel">
+            <h2>LAN Chat & File Transfer</h2>
+            <div id="chat-box" class="chat-box"></div>
+
+            <div class="input-group">
+                <input type="text" id="username" placeholder="Username" class="input-field">
+                <input type="text" id="message" placeholder="Type your message..." class="input-field">
+                <button onclick="sendMessage()" class="btn">Send</button>
+            </div>
+
+            <div class="file-group">
+                <input type="file" id="fileInput" class="input-field">
+                <button onclick="sendFile()" class="btn">Send File</button>
+            </div>
+
+            <div class="stats">
+                <h3>Network Stats</h3>
+                <p>Latency: <span id="latency">0</span> ms</p>
+                <p>Packets Sent: <span id="sent">0</span></p>
+                <p>Packets Received: <span id="received">0</span></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LAN Chat & File Transfer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="chat-container">
+        <h2>LAN Chat & File Transfer</h2>
+        <div id="chat-box"></div>
+
+        <input type="text" id="username" placeholder="Enter your username">
+        <input type="text" id="message" placeholder="Type a message">
+        <button onclick="sendMessage()">Send Message</button>
+        <hr>
+        <input type="file" id="fileInput">
+        <button onclick="sendFile()">Send File</button>
+
+        <h3>Network Stats</h3>
+        <div id="stats">
+            <p>Latency: <span id="latency">0</span> ms</p>
+            <p>Packets Sent: <span id="sent">0</span></p>
+            <p>Packets Received: <span id="received">0</span></p>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/crypto-js/4.1.1/crypto-js.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html> -->
